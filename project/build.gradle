@@ -1,10 +1,10 @@
 plugins {
     id 'java'
     id("com.diffplug.spotless") version "8.4.0"
-    id "org.wpilib.GradleRIO" version "2027.0.0-alpha-8"
+    id "org.wpilib.GradleRIO" version "2027.1-1.0-beta"
 }
 
-ext.wpilibVersion = "2027.0.0-alpha-8"
+ext.wpilibVersion = "2027.1-1.0-beta"
 
 repositories {
     mavenCentral()

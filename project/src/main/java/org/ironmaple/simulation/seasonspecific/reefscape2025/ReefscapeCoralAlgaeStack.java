@@ -128,7 +128,7 @@ public class ReefscapeCoralAlgaeStack extends GamePieceOnFieldSimulation {
     }
 
     private static final Transform3d STACK_TO_ALGAE = new Transform3d(
-            new Translation3d(0, 0, 0.3 + org.wpilib.math.util.Units.inchesToMeters(8)), new Rotation3d());
+            new Translation3d(0, 0, 0.3 + org.wpilib.math.util.UnitConversions.inchesToMeters(8)), new Rotation3d());
 
     /** @see #getStackedAlgaePoses() */
     public static List<Pose3d> getStackedAlgaePoses(SimulatedArena arena) {

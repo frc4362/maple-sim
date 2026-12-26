@@ -10,7 +10,7 @@
 - **JavaDocs**: https://shenzhen-robotics-alliance.github.io/maple-sim/javadocs/
 - **Physics Engine**: dyn4j 5.0.2 (2D rigid-body dynamics)
 - **Java Version**: 25 (source & target compatibility, matches the WPILib 2027 JDK)
-- **WPILib Version**: 2027.0.0-alpha-8 artifacts (WPILib 2027 alpha 7 install; packages are `org.wpilib.*`, Maven group `org.wpilib`)
+- **WPILib Version**: 2027.1-1.0-beta artifacts (WPILib 2027.1-1 beta install; packages are `org.wpilib.*`, Maven group `org.wpilib`)
 - **Gradle Version**: 9.4.1
 - **Fork**: frc4362/maple-sim (adds Team 254's swerve extensibility changes on top of upstream)
 
@@ -38,7 +38,7 @@ maple-sim/
 ### Gradle Plugins Used
 - `java` - Java compilation (library is pure Java; the old C++/JNI build was removed)
 - `com.diffplug.spotless` 8.4.0 - Code formatting (palantir-java-format 2.103.0, needed for JDK 25)
-- `org.wpilib.GradleRIO` 2027.0.0-alpha-8 - WPILib dependencies and desktop test support
+- `org.wpilib.GradleRIO` 2027.1-1.0-beta - WPILib dependencies and desktop test support
 - `maven-publish` - Publishing to Maven
 
 ### Dependencies
@@ -46,7 +46,7 @@ maple-sim/
 **Core Physics**:
 - `org.dyn4j:dyn4j:5.0.2` - Physics engine
 
-**WPILib Dependencies** (`wpi.java.deps.wpilib()`, version 2027.0.0-alpha-8):
+**WPILib Dependencies** (`wpi.java.deps.wpilib()`, version 2027.1-1.0-beta):
 - Core WPILib, wpimath, wpiunits, ntcore, wpiutil, hal, telemetry (replaces SmartDashboard)
 
 **Additional Libraries**:
@@ -54,7 +54,7 @@ maple-sim/
 
 **Testing**: JUnit 5 in `project/src/test` (headless smoke tests of the swerve sim; run with `./gradlew test`).
 
-**WPILib 2027 API notes**: `ChassisSpeeds` -> `ChassisVelocities` (`vx`/`vy`/`omega`), `SwerveModuleState` -> `SwerveModuleVelocity`, `DriverStation` queries -> `RobotState` / `MatchState` / `DriverStationErrors`, `Alliance` is a top-level `RED`/`BLUE` enum, `Translation2d.getAngle()` returns `Optional`.
+**WPILib 2027 API notes**: `ChassisSpeeds` -> `ChassisVelocities` (`vx`/`vy`/`omega`), `SwerveModuleState` -> `SwerveModuleVelocity`, `DriverStation` queries -> `RobotState` / `MatchState` / `DriverStationErrors`, `RoboRioSim` -> `SystemcoreSim`, `org.wpilib.math.util.Units` -> `UnitConversions`, `Alliance` is a top-level `RED`/`BLUE` enum, `Translation2d.getAngle()` returns `Optional`.
 
 ### Build Tasks
 
@@ -94,7 +94,7 @@ maple-sim/
 **Maven Coordinates**:
 - **Group ID**: `org.ironmaple`
 - **Artifact ID**: `maplesim-java`
-- **Version**: Defined in `project/publish.gradle` (currently `0.3.14-test`)
+- **Version**: Defined in `project/publish.gradle` (currently `0.4.0-beta-4362-wpilib2027.1-1`)
 
 **Publishing Location**:
 - Local test repo: `docs/vendordep/repos/releases`

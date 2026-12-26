@@ -7,7 +7,6 @@ import org.ironmaple.simulation.SimulatedArena;
 import org.ironmaple.simulation.drivesims.SwerveModuleSimulation;
 import org.ironmaple.simulation.motorsims.SimMotorConfigs;
 import org.wpilib.math.system.DCMotor;
-import org.wpilib.math.util.Units;
 import org.wpilib.units.measure.*;
 
 public class SwerveModuleSimulationConfig implements Supplier<SwerveModuleSimulation> {
